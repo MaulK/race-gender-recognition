@@ -1,0 +1,19 @@
+# Facial Analysis Application Dependencies
+# Python 3.9+ required
+
+# Core face detection and analysis library
+deepface>=0.0.90
+
+# UI framework
+gradio>=4.0.0
+
+# Image processing
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Deep learning backend (required by DeepFace)
+tensorflow>=2.13.0
+
+# Additional utilities
+numpy>=1.24.0
+pandas>=2.0.0
